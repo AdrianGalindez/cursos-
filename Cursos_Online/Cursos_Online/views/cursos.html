@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EducaNet - Detalles del Curso</title>
+    <link rel="stylesheet" href="../css/cursos.css">
+    <!-- <link rel="stylesheet" href="../css/indexStyle.css" /> -->
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+<!-- Header -->
+    <header class="header">
+      <a href="index.html" class="logo">Educa<span>Net</span></a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <div class="nav-container">
+        <div class="search-container">
+          <span class="search-icon">🔍</span>
+          <input type="text" placeholder="Buscar Cursos" />
+        </div>
+            <nav class="header-buttons">
+                <!-- <button class="btn-courses" onclick="window.location.href='index.html'">Últimos Cursos</button> -->
+                <button id="btn-cursos" class="btn-courses">Últimos Cursos</button>
+                <button class="btn-session" onclick="window.location.href='login.html'">Iniciar Sesión</button>
+                <button class="btn-register" onclick="window.location.href='register.html'">Registrarme</button>
+            </nav>
+      </div>
+    </header>
+
+
+    <!-- Botón volver -->
+    <!-- <a href="index.html" class="back-button" aria-label="Volver">←</a> -->
+    <br><br><br>
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Video Section -->
+        <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=1200&h=450&fit=crop" alt="Video del curso" class="video-section">
+
+        <!-- Course Description -->
+        <section class="description-box">
+            <h3>Descripción del Curso:</h3>
+            <p>Este curso te enseñará los conceptos básicos de la programación, incluyendo variables, estructuras de control y funciones.</p>
+        </section>
+
+        <!-- Lessons -->
+        <div class="lessons-grid">
+            <article class="lesson-card">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400&h=130&fit=crop" alt="Lección 1" class="lesson-thumbnail">
+                <h4>Lección 1: Introducción a lógica de programación</h4>
+                <p>Duración: 40 minutos</p>
+                <button class="btn-lesson">Ver Lección</button>
+            </article>
+
+            <article class="lesson-card">
+                <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=400&h=130&fit=crop" alt="Lección 2" class="lesson-thumbnail">
+                <h4>Lección 2: Variables y tipos de datos</h4>
+                <p>Duración: 25 minutos</p>
+                <button class="btn-lesson">Ver Lección</button>
+            </article>
+
+            <article class="lesson-card">
+                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=400&h=130&fit=crop" alt="Lección 3" class="lesson-thumbnail">
+                <h4>Lección 3: Condicionales</h4>
+                <p>Duración: 30 minutos</p>
+                <button class="btn-lesson">Ver Lección</button>
+            </article>
+        </div>
+
+        <!-- Extra Lessons -->
+        <div class="extra-lessons">
+            <article class="lesson-card">
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=130&fit=crop" alt="Lección 4" class="lesson-thumbnail">
+                <h4>Lección 4: Bucles</h4>
+                <p>Duración: 45 minutos</p>
+                <button class="btn-lesson">Ver Lección</button>
+            </article>
+
+            <article class="lesson-card">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=130&fit=crop" alt="Lección 5" class="lesson-thumbnail">
+                <h4>Lección 5: Funciones</h4>
+                <p>Duración: 40 minutos</p>
+                <button class="btn-lesson">Ver Lección</button>
+            </article>
+        </div>
+
+        <!-- Comments Button -->
+        <section class="comments-section">
+            <button class="btn-comments" id="btn-toggle-reseñas">Comentarios</button>
+        </section>
+        <div id ="mostrar_reseñas">
+        <!-- Reviews -->
+        <section class="reviews-section"  id="lista-resenas" class="contenedor-resenas">
+            <article class="review-card">
+                <div class="stars">★★★★☆</div>
+                <div class="review-title">Excelente Curso</div>
+                <div class="review-subtitle">Muy bien explicado y fácil de seguir. Recomendado.</div>
+                <div class="reviewer">
+                    <img src="https://i.pravatar.cc/28?img=1" alt="Usuario" class="reviewer-avatar">
+                    <span>Carlos Ruiz</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <div class="review-title">Muy completo</div>
+                <div class="review-subtitle">Aprendí mucho con este curso, gracias.</div>
+                <div class="reviewer">
+                    <img src="https://i.pravatar.cc/28?img=5" alt="Usuario" class="reviewer-avatar">
+                    <span>Ana López</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★☆</div>
+                <div class="review-title">Buena base</div>
+                <div class="review-subtitle">Ideal para principiantes en programación.</div>
+                <div class="reviewer">
+                    <img src="https://i.pravatar.cc/28?img=8" alt="Usuario" class="reviewer-avatar">
+                    <span>Pedro Martínez</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <div class="review-title">Increíble</div>
+                <div class="review-subtitle">El mejor curso que he tomado hasta ahora.</div>
+                <div class="reviewer">
+                    <img src="https://i.pravatar.cc/28?img=9" alt="Usuario" class="reviewer-avatar">
+                    <span>Laura García</span>
+                </div>
+            </article>
+        </section>
+         <!-- <div id="lista-resenas" class="contenedor-resenas"> -->
+    <!-- Aquí se agregan reseñas automáticamente -->
+         </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button class="btn-review" id="btn-resena" class="btn-reseña">Dejar Reseña</button>
+            <!-- <button id="btn-resena" class="btn-reseña">Dejar reseña</button> -->
+            <!-- <button id="btn-inscribirse" class="btn-enroll">
+                <span>✓</span>
+                <span>Inscribirme al Curso</span>
+            </button> -->
+            <button id="btn-inscribirse"  class="btn-enroll">
+                <span style="font-weight:bold;">✓</span>
+                <span>Inscribirme al Curso</span>
+            </button>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">  
+        <div class="footer-links">
+            <a href="#">Trámites</a>
+            <span>|</span>
+            <a href="#">Políticas de privacidad</a>
+            <span>|</span>
+            <a href="#">Contacto</a>
+        </div>
+        <p>© 2025 EducaNet. Todos los derechos reservados.</p>
+    </footer>
+    <script src="../js/cursos.js"></script>
+</body>
+</html>

@@ -1,0 +1,477 @@
+/* ===== VARIABLES DE COLORES ===== */
+:root {
+    --color-primary: #0066FF;
+    --color-secondary: #1ABC9C;
+    --color-accent: #68D8C2;
+    --color-light-blue: #64b5f6;
+    --color-lighter-blue: #90caf9;
+    --color-background: #e8f0f8;
+    --color-white: #FFFFFF;
+    --color-text-dark: #333;
+    --color-text-gray: #666;
+    --color-border: #ddd;
+    --color-warning: #ffa000;
+}
+
+
+/* ===== RESET Y BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-background);
+    animation: fadeIn 0.5s ease-in;
+}
+
+
+/* ===== HEADER ===== */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: var(--color-primary);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--color-white);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    animation: slideDown 0.6s ease-out;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+.logo span { color: var(--color-accent); }
+
+/* ===== MENÚ HAMBURGUESA ===== */
+.menu-checkbox {
+    display: none;
+}
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* ===== NAV CONTAINER ===== */
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* ===== BUSCADOR ===== */
+.search-container {
+    position: relative;
+    flex: 1;
+    max-width: 400px;
+}
+.search-container input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    background-color: var(--color-white);
+    transition: all 0.3s ease;
+}
+.search-container input:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: var(--color-text-dark);
+}
+
+/* ===== BOTONES DEL HEADER ===== */
+.header-buttons {
+    display: flex;
+    gap: 15px;
+}
+.header-buttons button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+.btn-courses {
+    background: transparent;
+    color: var(--color-white);
+}
+.btn-courses:hover {
+    border-color: var(--color-white);
+    transform: translateY(-2px);
+}
+.btn-session {
+    background-color: var(--color-light-blue);
+    color: var(--color-white);
+}
+.btn-session:hover {
+    background-color: #42a5f5;
+    transform: translateY(-2px);
+}
+.btn-register {
+    background-color: var(--color-lighter-blue);
+    color: var(--color-white);
+}
+.btn-register:hover {
+    background-color: var(--color-light-blue);
+    transform: translateY(-2px);
+}
+
+/* ===== BACK BUTTON ===== */
+.back-button {
+    margin: 100px 40px 0px;
+    width: 45px;
+    height: 45px;
+    background-color: var(--color-white);
+    border: 2px solid var(--color-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+    font-size: 22px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.back-button:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    transform: scale(1.1);
+}
+
+/* ===== MAIN ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 40px 60px;
+}
+
+/* ===== VIDEO SECTION ===== */
+.video-section {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    animation: scaleIn 0.8s ease-out;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.video-section:hover {
+    transform: scale(1.01);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== DESCRIPTION ===== */
+.description-box {
+    background-color: var(--color-white);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    border: 2px solid var(--color-border);
+    animation: slideUp 0.9s ease-out;
+    transition: all 0.3s ease;
+}
+.description-box:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+    border-color: var(--color-primary);
+}
+.description-box h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: var(--color-text-dark);
+}
+.description-box p {
+    color: var(--color-text-gray);
+    line-height: 1.7;
+}
+
+/* ===== LESSONS ===== */
+.lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.lesson-card {
+    background-color: var(--color-white);
+    border-radius: 12px;
+    padding: 18px;
+    border: 2px solid var(--color-border);
+    transition: all 0.3s ease;
+}
+.lesson-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border-color: var(--color-primary);
+}
+.lesson-thumbnail {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+.lesson-card:hover .lesson-thumbnail {
+    transform: scale(1.05);
+}
+.btn-lesson {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-lesson:hover {
+    background-color: #148f77;
+    transform: scale(1.03);
+}
+
+.lesson-card h4 {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: var(--color-text-dark);
+}
+
+.lesson-card p {
+    color: var(--color-text-gray);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+/* ===== EXTRA LESSONS ===== */
+.extra-lessons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+/* ===== COMMENTS ===== */
+.comments-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.btn-comments {
+    background-color: var(--color-light-blue);
+    color: var(--color-white);
+    border: none;
+    padding: 12px 35px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+.btn-comments:hover {
+    background-color: #42a5f5;
+    transform: scale(1.05);
+}
+
+/* ===== REVIEWS ===== */
+.reviews-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.review-card {
+    background-color: var(--color-white);
+    padding: 18px;
+    border-radius: 12px;
+    border: 2px solid var(--color-border);
+    transition: all 0.3s ease;
+}
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    border-color: var(--color-primary);
+}
+
+.review-subtitle {
+    font-size: 13px;
+    color: var(--color-text-gray);
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.stars { color: var(--color-warning); margin-bottom: 10px; }
+/* Estilos del avatar */
+.reviewer-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    object-fit: cover;
+}
+
+.review-card:hover .reviewer-avatar {
+    transform: scale(1.1);
+    box-shadow: 0 2px 8px rgba(0, 102, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .reviews-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .reviews-section {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+/* ===== ACTION BUTTONS ===== */
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin: 40px 0;
+}
+.btn-review, .btn-enroll {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    border: none;
+    padding: 13px 45px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    animation: slideUp 1.4s ease-out;
+}
+.btn-review:hover {
+    background-color: #148f77;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(26, 188, 156, 0.4);
+}
+.btn-enroll { animation: pulse 2s ease-in-out infinite; }
+.btn-enroll:hover { animation: none; transform: scale(1.05); }
+
+/* ======== RESPONSIVE MENU ======== */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+    font-size: 1.8rem;
+    cursor: pointer;
+    margin-right: 15px;
+  }
+
+  .menu-checkbox {
+    display: none;
+  }
+
+  .nav-container {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+    position: absolute;
+    top: 60px; /* debajo del header */
+    left: 0;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 99;
+    padding: 15px 0;
+  }
+
+  /* Mostrar menú al activar el checkbox */
+  .menu-checkbox:checked ~ .nav-container {
+    display: flex;
+  }
+
+  /* Estilos de búsqueda adaptados */
+  .search-container {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    width: 90%;
+    margin-bottom: 15px;
+  }
+
+  .search-container input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 8px;
+    outline: none;
+    font-size: 1rem;
+  }
+
+  /* Botones centrados y espaciados */
+  .header-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 90%;
+  }
+
+  .header-buttons button {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+  }
+}
+
+/* ======== MODO ESCRITORIO ======== */
+@media (min-width: 769px) {
+  .menu-icon {
+    display: none;
+  }
+
+  .nav-container {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background: none;
+    position: static;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .search-container {
+    width: 250px;
+    margin: 0;
+  }
+
+  .header-buttons {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .header-buttons button {
+    width: auto;
+  }
+}
+
+#mostrar_reseñas {
+    display: none;
+}

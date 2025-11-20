@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EducaNet - Página Inicial</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/index.css" />
+
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <a href="index.html" class="logo">Educa<span>Net</span></a>
+
+      <!-- Botón hamburguesa (controlado por checkbox) -->
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <div class="nav-container">
+        <div class="search-container">
+          <span class="search-icon">🔍</span>
+          <input type="text" placeholder="Buscar Cursos" />
+        </div>
+        <nav class="header-buttons">
+            <button class="btn-courses" onclick="window.location.href='index.html'">Últimos Cursos</button>
+            <button class="btn-session" onclick="window.location.href='login.html'">Iniciar Sesión</button>
+            <button class="btn-register" onclick="window.location.href='register.html'">Registrarme</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <div class="courses-grid">
+  
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">  
+        <div class="footer-links">
+            <a href="#">Trámites</a>
+            <span>|</span>
+            <a href="#">Políticas de privacidad</a>
+            <span>|</span>
+            <a href="#">Contacto</a>
+        </div>
+        <p>© 2025 EducaNet. Todos los derechos reservados.</p>
+
+        <script src="../js/index.js"></script>
+    </footer>
+  </body>
+</html>
